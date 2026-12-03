@@ -13,7 +13,6 @@ Explicit task instructions override these defaults; project conventions override
 
 ## Implementation
 
-- When asked to remove a language from a project, remove its application code only. Config files that the project's tools require in that language (such as `cloudflare.config.ts` in a Rust project) stay, and so do those tools; ask before replacing one.
 - Parse untrusted input into precise types at boundaries; encode internal invariants in types and constructors. Handle real external failures, but do not add guards or fallbacks for impossible internal states.
 - Fail fast and fail loud; preserve error causes and useful operation context without exposing secrets. Never silently swallow failures.
 - Changed code must pass type checking; justify any suppression. Document non-obvious public API contracts; use Google-style docstrings for Python unless the project differs.
