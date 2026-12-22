@@ -49,5 +49,5 @@ Use project scripts and installed tooling; do not replace a project's toolchain 
 ## Git and coordination
 
 - One logical change per commit; imperative subject, at most 72 characters. Never amend or rebase commits pushed to shared branches.
-- File issues about mcstack skills (bde-mode, principle-*, reflect and the rest, including copies vendored into other repos under `.agents/skills/`) against `volker48/mcstack`, whose checkout is `~/code/mcstack`, not against the repo that vendors them.
+- File issues about mcstack skills (reflect and the rest, including copies vendored into other repos under `.agents/skills/`) against `volker48/mcstack`, whose checkout is `~/code/mcstack`, not against the repo that vendors them.
 - Config or skills asked for "in the repo" go under the repo (such as `.claude/` or `.agents/`) and get committed, never in the global `~/.claude`.
